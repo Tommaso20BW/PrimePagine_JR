@@ -1,9 +1,9 @@
 {
   "hashes": {
-    "tuttosport": "46e93b86803c0814f9876900f17c989314057980e322eac2f44b42749642c379",
-    "gazzetta": "78b21a9fef87c9eef4870ce2fcc837436dbfa78e03e5af78b77d711436cdac1b",
-    "corriere": "0c8799353edc61b3dab21b21627afebe1cd96e0dec02ec1dfffec74488b14c77"
+    "tuttosport": "626b24dfa53cf0259ec7ca2887e8dbaee71a34a6d8a43493f0119b108139a726",
+    "gazzetta": "c441596bf67c18f1fac648286a3897dd819d5912407c12890eb6e6449717a05f",
+    "corriere": "be06c22aa2723999cee5517a7c77ef639068b8d0c25a6b570a62a591efd07fe1"
   },
-  "ultima_data_controllo": "2026-11-29",
-  "ultima_data_invio": "2026-11-29"
+  "ultima_data_controllo": "2026-11-30",
+  "ultima_data_invio": "2026-11-30"
 }
